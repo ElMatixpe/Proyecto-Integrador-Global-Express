@@ -35,7 +35,7 @@ export const fechaCorta = (iso) => {
   return `${d}/${m}/${a}`;
 };
 
-const mesDe = (iso) => iso.slice(0, 7); 
+const mesDe = (iso) => iso.slice(0, 7);
 
 const etiquetaMes = (ym) => {
   const [a, m] = ym.split('-');
@@ -445,8 +445,8 @@ export function generarReporte(idIndicador, ventasPeriodo, todasLasVentas, desde
     const filas = meses.map((ym) => {
       const primeroMes = `${ym}-01`;
       const ultimoMes = `${ym}-${dosDigitos(diasDelMes(ym))}`;
-      const ini = desde > primeroMes ? desde : primeroMes; 
-      const fin = hasta < ultimoMes ? hasta : ultimoMes; 
+      const ini = desde > primeroMes ? desde : primeroMes;
+      const fin = hasta < ultimoMes ? hasta : ultimoMes;
 
       const actual = suma(filtrarPorPeriodo(pagadasTodas, ini, fin));
 
